@@ -8,12 +8,12 @@
     },
     "beta": {
       "available": true,
-      "build": 10106,
-      "version": "1.1.4-beta",
-      "size": 3111904,
-      "sha256": "2675df164912f185b4d34dda91adc060eaf2a02c4cc3c9b60597e40086584ee5",
-      "url": "https://raw.githubusercontent.com/mundi-lab/MUNDI-updates/main/firmware/MUNDI_114_OTA.bin",
-      "signature": "MEYCIQCD9A91JFA27uNryLIn9Cb0Hew+OnyIIOvrl7ztXyaiigIhAL+YPDHUCJcrWT03iKlR1JZgVZBeDpknZJpxiXJdI/AQ"
+      "build": 10107,
+      "version": "1.1.5-beta",
+      "size": 3113008,
+      "sha256": "85d36c474e443777c7e57d2a42da861b4ac5d2c06c39540e301110d9fba9be80",
+      "url": "https://raw.githubusercontent.com/mundi-lab/MUNDI-updates/main/firmware/MUNDI_115_OTA.bin",
+      "signature": "MEYCIQChx56KKJeZIMa6T/o2lBBFKTlJo+J4oEJ0+UMOwmaLxAIhANraNeiWB7+992h5coA/ZeFWsWTDjVKwaQsjwsHyPfG3"
     }
   }
 }
