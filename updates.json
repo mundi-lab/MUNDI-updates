@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "product": "MUNDI",
+  "hardware": "waveshare-esp32-s3-lcd-1.47",
+  "channels": {
+    "stable": {
+      "available": false
+    },
+    "beta": {
+      "available": false
+    }
+  }
+}
