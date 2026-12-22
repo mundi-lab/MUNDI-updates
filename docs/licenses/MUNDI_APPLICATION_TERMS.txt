@@ -1,0 +1,10 @@
+MUNDI Living Worlds — application terms (POND and HIDA)
+Copyright (c) 2026 Daniel Dombrovsky.
+
+The official MUNDI firmware is provided at no charge. Permission is granted to download, install, run, copy as necessary for your own use, modify for your own use, and relink the supplied MUNDI application objects with modified versions of the linked libraries. Reverse engineering and debugging to exercise those rights, including debugging modifications to the linked libraries, are permitted. These terms do not restrict any rights granted by the applicable third-party licenses or mandatory law.
+
+The MUNDI application's original source code and artwork are not licensed as open source by these terms. No other license to the original MUNDI application or artwork is implied. Share the official download link so recipients can access the firmware and its corresponding materials.
+
+Third-party components are licensed separately by their respective copyright holders, as described in THIRD_PARTY_NOTICES.md, the licenses directory and original source headers. Their respective licenses prevail for those components; no additional restriction is imposed by these application terms.
+
+The firmware is provided as is, without a promise of ongoing support or warranty except where mandatory law provides otherwise.

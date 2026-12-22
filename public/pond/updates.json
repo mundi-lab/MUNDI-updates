@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "product": "POND",
+  "hardware": "waveshare-esp32-s3-lcd-1.47b-pond",
+  "channels": {
+    "stable": {
+      "available": true,
+      "build": 10001,
+      "version": "1.0.0-beta.1",
+      "size": 1909728,
+      "sha256": "eab33e0f0b792e4df375dcd1a827fa3ed331846910ac533643865598f2597c3b",
+      "url": "https://raw.githubusercontent.com/mundi-lab/MUNDI-updates/main/public/pond/firmware/POND_1.0.0-beta.1_OTA.bin",
+      "signature": "MEUCIQDtm8SYHMpLklQZTzI96aMlqE/Yna+ZzYrI4r+q81HsCAIgF2tyYEvKfgX4pv61TetZ5eRHe9ETn6zXsRGrBJguU+g="
+    }
+  }
+}

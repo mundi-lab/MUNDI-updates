@@ -1,0 +1,6 @@
+MUNDI Living Worlds — 1.0.0-beta.1
+Free firmware by Daniel Dombrovsky. The original application source is private.
+
+Arduino ESP32 3.3.8 (LGPL-2.1-or-later), Adafruit NeoPixel 1.16.0 (LGPL-3.0-or-later), and Arduino GFX 1.7.0 (BSD and per-file notices) are among the included components. See THIRD_PARTY_NOTICES.md, MUNDI_APPLICATION_TERMS.txt and the original licenses in this directory.
+
+Matching third-party sources, MUNDI object files and relinking scripts are available at no charge from ../MUNDI_Relink_1.0.0-beta.1.zip. Read the README in the kit for reconstruction and installation instructions. Third-party license rights are not restricted by the MUNDI terms.

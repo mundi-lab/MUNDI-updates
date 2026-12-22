@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "product": "HIDA",
+  "hardware": "waveshare-esp32-s3-lcd-1.47b-hida",
+  "channels": {
+    "stable": {
+      "available": true,
+      "build": 10001,
+      "version": "1.0.0-beta.1",
+      "size": 2341312,
+      "sha256": "f245bf090911464a3d17b5cf9f316a7b2701c121544ea9c2ec74cbcebe9e2272",
+      "url": "https://raw.githubusercontent.com/mundi-lab/MUNDI-updates/main/public/hida/firmware/HIDA_1.0.0-beta.1_OTA.bin",
+      "signature": "MEUCIGqJRZjomR4hfi2biylPxKcb8Jam91OCDzYT3A5AcKcPAiEAummsm3LEd9HXJM6nyqvM5u7QW1GlvKwmNyX6Q4I58VQ="
+    }
+  }
+}

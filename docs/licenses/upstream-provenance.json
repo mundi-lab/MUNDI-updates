@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Arduino-ESP32-LGPL-2.1.md",
+    "sha": "b14d908353de3bfc2474581ca5fe2310d29ac501",
+    "url": "https://github.com/espressif/arduino-esp32/blob/3.3.8/LICENSE.md"
+  },
+  {
+    "name": "LGPL-3.0.txt",
+    "sha": "513d1c01fe5b5b9724e999d8eb041ff17d444eaa",
+    "url": "https://github.com/spdx/license-list-data/blob/main/text/LGPL-3.0-only.txt"
+  },
+  {
+    "name": "GPL-3.0.txt",
+    "sha": "f6cdd22a6c1fbc887e08a215cb4beb3c47048041",
+    "url": "https://github.com/spdx/license-list-data/blob/main/text/GPL-3.0-only.txt"
+  },
+  {
+    "name": "ESP-IDF-LICENSE.txt",
+    "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "url": "https://github.com/espressif/esp-idf/blob/v5.5.4/LICENSE"
+  },
+  {
+    "name": "ESP-IDF-COPYRIGHT.rst",
+    "sha": "bf9ad5fad3c032ee522c3c1545ed113c2ac05a41",
+    "url": "https://github.com/espressif/esp-idf/blob/v5.5.4/docs/en/COPYRIGHT.rst"
+  },
+  {
+    "name": "FreeRTOS-LICENSE.txt",
+    "sha": "9cf106272ac3b56b0c4c80218e8fc10a664ca5f4",
+    "url": "https://github.com/espressif/esp-idf/blob/v5.5.4/components/freertos/FreeRTOS-Kernel/LICENSE.md"
+  },
+  {
+    "name": "wpa_supplicant-LICENSE.txt",
+    "sha": "ce871f52841bb7d5af1a0bf110439843c66b1f60",
+    "url": "https://github.com/espressif/esp-idf/blob/v5.5.4/components/wpa_supplicant/README"
+  },
+  {
+    "name": "mdns-LICENSE.txt",
+    "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "url": "https://github.com/espressif/esp-protocols/blob/mdns-v1.11.0/components/mdns/LICENSE"
+  },
+  {
+    "name": "HTTP-parser-LICENSE.txt",
+    "sha": "df6ff2563adcf2133cccc209f11440b209f22d92",
+    "url": "https://github.com/espressif/esp-idf/blob/v5.5.4/components/http_parser/LICENSE.txt"
+  },
+  {
+    "name": "Newlib-COPYING.txt",
+    "sha": "86827de4bcecbe78b0ae77d1e381588f9d4effc7",
+    "url": "https://github.com/espressif/esp-idf/blob/v5.5.4/components/newlib/COPYING.NEWLIB"
+  },
+  {
+    "name": "lwIP-COPYING.txt",
+    "sha": "90465f592ceafc10f2e8d3374cf52d55a39d6cde",
+    "url": "https://github.com/espressif/esp-lwip/blob/fd432e4ee2cfb7f7f1c7eb7227e0173412e7b84e/COPYING"
+  },
+  {
+    "name": "cJSON-LICENSE.txt",
+    "sha": "78deb0406d713ab9730e3c2447be1abdbd70b9a2",
+    "url": "https://github.com/DaveGamble/cJSON/blob/c859b25da02955fef659d658b8f324b5cde87be3/LICENSE"
+  },
+  {
+    "name": "protobuf-c-LICENSE.txt",
+    "sha": "c84ada6d02889703c44750ec95d04db7f5df0ca4",
+    "url": "https://github.com/protobuf-c/protobuf-c/blob/abc67a11c6db271bedbb9f58be85d6f4e2ea8389/LICENSE"
+  },
+  {
+    "name": "MbedTLS-LICENSE.txt",
+    "sha": "776ac77eaf5a0da545f95ad7386b9954378fa8ae",
+    "url": "https://github.com/espressif/mbedtls/blob/ffb280bb63c78bfec1e1ab55040671768c85c923/LICENSE"
+  },
+  {
+    "name": "TLSF-LICENSE.txt",
+    "sha": "aa912d706b7b997d7d31d69011c4253d45091a0a",
+    "url": "https://github.com/espressif/tlsf/blob/2867f6883a12920b1969ff9624c0ab0e4185c2ce/include/tlsf.h"
+  },
+  {
+    "name": "ESP-IDF-crypto-mbedtls-header.txt",
+    "sha": "9c65c304f8bcc6dab930c627646c159419f52455",
+    "url": "https://github.com/espressif/esp-idf/blob/735507283d/components/wpa_supplicant/esp_supplicant/src/crypto/crypto_mbedtls.c"
+  },
+  {
+    "name": "GCC-runtime-exception.txt",
+    "sha": "e1b3c69c179dfaff5744ea4bf853e6b0d90c9ef9",
+    "url": "https://github.com/gcc-mirror/gcc/blob/releases/gcc-14.2.0/COPYING.RUNTIME"
+  },
+  {
+    "name": "esp-diagnostics-LICENSE.txt",
+    "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "url": "https://github.com/espressif/esp-insights/blob/main/LICENSE"
+  },
+  {
+    "name": "FreeBSD-net80211-license-header.txt",
+    "sha": "1299f86ebdc75ae7a5b6b8759b134f4cde4443de",
+    "url": "https://github.com/freebsd/freebsd-src/blob/main/sys/net80211/ieee80211.c"
+  },
+  {
+    "name": "CC0-1.0.txt",
+    "sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "url": "https://github.com/spdx/license-list-data/blob/main/text/CC0-1.0.txt"
+  },
+  {
+    "name": "BSD-3-Clause.txt",
+    "sha": "ea890afbc70c94011b765722a95e2c8c7d4f1233",
+    "url": "https://github.com/spdx/license-list-data/blob/main/text/BSD-3-Clause.txt"
+  },
+  {
+    "name": "BSD-2-Clause.txt",
+    "sha": "5f662b354cd40cd5339d5aa05d74b15405138230",
+    "url": "https://github.com/spdx/license-list-data/blob/main/text/BSD-2-Clause.txt"
+  },
+  {
+    "name": "MIT.txt",
+    "sha": "d817195dad53ec992418c28ffca5fbd1cd86502a",
+    "url": "https://github.com/spdx/license-list-data/blob/main/text/MIT.txt"
+  }
+]

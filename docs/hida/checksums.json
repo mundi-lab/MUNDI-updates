@@ -1,0 +1,12 @@
+[
+  {
+    "file": "HIDA_1.0.0-beta.1_FACTORY.bin",
+    "size": 2408448,
+    "sha256": "c5e069a2964c6dbe1fdbf1c9496f99363dba6a380777565c6648867985e40f9a"
+  },
+  {
+    "file": "HIDA_1.0.0-beta.1_OTA.bin",
+    "size": 2341312,
+    "sha256": "f245bf090911464a3d17b5cf9f316a7b2701c121544ea9c2ec74cbcebe9e2272"
+  }
+]

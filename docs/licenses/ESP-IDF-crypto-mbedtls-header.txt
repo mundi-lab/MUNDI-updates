@@ -1,0 +1,55 @@
+/*
+ * SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+#ifdef ESP_PLATFORM
+#include "esp_system.h"
+#endif
+
+#include <errno.h>
+#include "utils/includes.h"
+#include "utils/common.h"
+#include "crypto.h"
+#include "random.h"
+#include "sha256.h"
+
+#include "mbedtls/ecp.h"
+#include "mbedtls/md.h"
+#include "mbedtls/aes.h"
+#include "mbedtls/bignum.h"
+#include "mbedtls/pkcs5.h"
+#include "mbedtls/cmac.h"
+#include "mbedtls/nist_kw.h"
+#include "mbedtls/des.h"
+#include "mbedtls/ccm.h"
+
+#include "common.h"
+#include "utils/wpabuf.h"
+#include "dh_group5.h"
+#include "md5.h"
+#include "sha1.h"
+#include "sha256.h"
+#include "sha384.h"
+#include "aes_wrap.h"
+#include "crypto.h"
+#include "mbedtls/esp_config.h"
+#include "mbedtls/sha1.h"
+
+#ifdef CONFIG_FAST_PBKDF2
+#include "fastpbkdf2.h"
+#include "fastpsk.h"
+#endif
+
+static int digest_vector(mbedtls_md_type_t md_type, size_t num_elem,
+                         const u8 *addr[], const size_t *len, u8 *mac)
+{
+    size_t i;
+    const mbedtls_md_info_t *md_info;
+    mbedtls_md_context_t md_ctx;
+    int ret;
+
+    mbedtls_md_init(&md_ctx);
+
+    md_info = mbedtls_md_info_from_type(md_type);
+    if (!md_info) {

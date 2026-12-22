@@ -1,0 +1,12 @@
+[
+  {
+    "file": "POND_1.0.0-beta.1_FACTORY.bin",
+    "size": 1978368,
+    "sha256": "6164f8c6c9eb1a169e4cf51fde3e3cd448b5e437978d729d94fb1bf57c144d10"
+  },
+  {
+    "file": "POND_1.0.0-beta.1_OTA.bin",
+    "size": 1909728,
+    "sha256": "eab33e0f0b792e4df375dcd1a827fa3ed331846910ac533643865598f2597c3b"
+  }
+]
